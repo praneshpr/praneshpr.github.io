@@ -60,6 +60,9 @@ a:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4p
 nav{position:sticky;top:0;z-index:10;background:var(--nav);color:var(--pine-ink);padding:0 max(5vw,20px)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap}
 .name{font-family:var(--fh);font-weight:var(--hw);font-size:clamp(24px,2.4vw,28px);letter-spacing:-.01em;text-decoration:none}
+.name{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.name .jobtitle{flex:none;font:600 13px var(--fb);letter-spacing:.01em;color:var(--acc);padding:3px 10px;border:1px solid color-mix(in srgb,var(--acc) 50%,transparent);border-radius:999px;transform:translateY(-3px)}
+@media(max-width:520px){.name{gap:8px}.name .jobtitle{font-size:12px;padding:2px 8px}}
 .links{display:flex;gap:2px;flex-wrap:wrap}
 .links a{text-decoration:none;padding:10px 12px;border-radius:999px;font-size:15px;opacity:.9}
 .links a:hover{background:rgba(255,255,255,.12);opacity:1}
@@ -240,7 +243,7 @@ h2{font-size:clamp(34px,4.2vw,48px)}
 
 <nav aria-label="Main">
   <div class="wrap">
-    <a class="name" href="#top">Pranesh Ranganathan</a>
+    <a class="name" href="#top">Pranesh Ranganathan<span class="jobtitle">Engineering Leader</span></a>
     <div class="links">
       <a href="#work">Work</a>
       <a href="#ai">AI</a>
