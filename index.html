@@ -16,16 +16,16 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /*
 VOICE: warm, casual, leader-like; growth-minded, never salesy.
 IDEA: tree growth rings, where each ring is a chapter of a career that kept growing outward.
 PICTURE: a large ring diagram in the hero with three labelled chapters and slowly orbiting dots.
-COLOUR and TYPE: graphite near-black, cool grey panels, one cobalt accent. Instrument Serif headings, Inter body.
+COLOUR and TYPE: graphite near-black, cool grey panels, one cobalt accent. Inter Tight headings, Inter body.
 LAYOUT: one calm column of bands; pine hero with a three-industry strip, then white and sage bands to the footer.
 */
-html{--fh:"Instrument Serif",Georgia,serif;--fb:Inter,system-ui,sans-serif;--hw:400;
+html{--fh:"Inter Tight",system-ui,sans-serif;--fb:Inter,system-ui,sans-serif;--hw:700;
   --c1:#1e1f24;--c1d:#2b2d35;--nav:#1e1f24;--c1l:#3a3c46;--acc:#7f9cff;--acc2:#3d5afe;--soft:#b9c6ff;--onacc:#0b1030;--onacc2:#1d2550;--onc1:#d4d6de;
   --tint:#f1f2f5;--tintd:#18191d;--lnl:#dfe1e7;--lnd:#2c2e35;--bgd:#121316;--c1n:#1a1b20;--rl:#7f9cff}
 :root{color-scheme:light dark;
@@ -152,8 +152,9 @@ footer{padding:28px max(5vw,20px);font-size:14px;color:#c9d0cd;background:var(--
   .links a{padding:10px 8px;font-size:14px}
 }
 
-h1{font-size:clamp(42px,6vw,66px);line-height:1;letter-spacing:-.01em}
-h2{font-size:clamp(34px,4.2vw,48px)}
+h1{font-size:clamp(36px,5vw,56px);line-height:1.02;letter-spacing:-.035em}
+h2{font-size:clamp(30px,3.6vw,42px);letter-spacing:-.03em}
+.num b,.stat70 b,.quote blockquote,.name{letter-spacing:-.035em}
 .links2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .cl{--cbg:var(--bg);display:flex;align-items:center;gap:14px;min-height:72px;padding:16px;border:1px solid var(--line);border-radius:16px;text-decoration:none;background:var(--card)}
 .cl:hover{border-color:var(--rule)}
@@ -241,8 +242,9 @@ h2{font-size:clamp(34px,4.2vw,48px)}
 .trail{animation:dash 6s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-120}}
 @media (prefers-reduced-motion:reduce){.pulse,.trail{animation:none}}
-h1{font-size:clamp(42px,6vw,66px);line-height:1;letter-spacing:-.01em}
-h2{font-size:clamp(34px,4.2vw,48px)}
+h1{font-size:clamp(36px,5vw,56px);line-height:1.02;letter-spacing:-.035em}
+h2{font-size:clamp(30px,3.6vw,42px);letter-spacing:-.03em}
+.num b,.stat70 b,.quote blockquote,.name{letter-spacing:-.035em}
 html[data-lbl=dot] :is(.tags li,.era .ind,.ind2,.who,.name .jobtitle){background:none!important;border:0!important;padding:0!important;border-radius:0!important;color:inherit!important;font-weight:600;display:inline-flex;align-items:center;gap:8px;opacity:.9}
 html[data-lbl=dot] :is(.tags li,.era .ind,.ind2,.who,.name .jobtitle)::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc2);flex:none}
 html[data-lbl=dot] .aiband .who::before,html[data-lbl=dot] .hero :is(.tags li,.era .ind)::before{background:var(--acc)}
