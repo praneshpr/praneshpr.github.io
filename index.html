@@ -218,13 +218,14 @@ h2{font-size:clamp(34px,4.2vw,48px)}
 .pr{display:grid}
 .pc{padding:20px 0;border-top:1px solid rgba(255,255,255,.14)}
 .pc:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
-.hop{display:flex;align-items:center;gap:12px;font-size:14px;color:rgba(255,255,255,.62)}
-.hop i{position:relative;flex:0 0 56px;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.3),var(--acc))}
+.hop{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;font-size:14px;color:rgba(255,255,255,.62)}
+.hop i{position:relative;flex:0 0 44px;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.3),var(--acc))}
 .hop i::before,.hop i::after{content:"";position:absolute;top:-3px;width:7px;height:7px;border-radius:50%}
 .hop i::before{left:-2px;background:rgba(255,255,255,.4)}
 .hop i::after{right:-2px;background:var(--acc)}
 .pc b{display:block;margin-top:8px;font-size:clamp(18px,1.8vw,21px);font-weight:600;color:#fff;line-height:1.3}
 @media(max-width:860px){.people{grid-template-columns:1fr}}
+@media(max-width:420px){.hop{font-size:12.5px;gap:8px;flex-wrap:nowrap;white-space:nowrap}.hop i{flex-basis:20px}}
 
 .rings{position:relative}
 .rings text{font:600 12.5px var(--fb);fill:var(--pine-ink)}
@@ -358,7 +359,7 @@ h2{font-size:clamp(34px,4.2vw,48px)}
         <p>It's the people who've grown into bigger roles on my teams, and gone on to grow others.</p>
       </div>
       <div class="pr">
-        <div class="pc"><div class="hop"><span>Engineer</span><i></i><span>Senior engineer</span></div><b>Senior ICs developed and promoted</b></div>
+        <div class="pc"><div class="hop"><span>Engineer</span><i></i><span>Senior</span><i></i><span>Staff / Tech lead</span></div><b>Engineers grown into senior, staff and tech-lead roles</b></div>
         <div class="pc"><div class="hop"><span>Engineer</span><i></i><span>Manager</span></div><b>Engineering managers developed and promoted</b></div>
         <div class="pc"><div class="hop"><span>Beyond my org chart</span></div><b>4 managers mentored across the org</b></div>
       </div>
